@@ -1,0 +1,14 @@
+[project]
+name = "instagram-profile-data-crawler"
+version = "0.1.0"
+description = "A clean Python starter project for fetching Instagram profile post metadata."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "requests>=2.31.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+

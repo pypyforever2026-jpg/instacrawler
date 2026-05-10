@@ -1,0 +1,4 @@
+# Add one Instagram username per line.
+# Lines starting with # are ignored.
+instagram
+
